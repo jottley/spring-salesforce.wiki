@@ -10,6 +10,7 @@ All major changes to the project will be documented here the changelog begins at
 - Added the ability to switch the authentication gateway -- bringing support for sandbox orgs
 - Sandbox connections can be created
 - Add the ability to use spring xml configuration
+- JavaDoc Plugin
 ### Changed
 - Based on Spring Social 1.1.4 and Spring 4.1.8
 - Builds with JDK 1.8
@@ -18,6 +19,8 @@ All major changes to the project will be documented here the changelog begins at
 - Fixed issue with getBlob where inputstream was closed before it could be used
 - Fixed issue with expired authentication where the user can re-authenticate to handle poorly formatted response
 - Reduce the number of constructors in SalesforceConnectionFactor.  They are marked @Deprecated for now.
+- Updated Maven Plugins to the latest version
 ### Removed
+- Maven Site Plugin
 
 
