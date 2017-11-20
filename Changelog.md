@@ -1,7 +1,7 @@
 # Changelog
 All major changes to the project will be documented here the changelog begins at version 1.2.0
 
-## [1.2.0] - Pending Release
+## [1.2.0]
 ### Added
 - Apache 2.0 licensed
 - Added the ability to change the Salesforce API version being used
