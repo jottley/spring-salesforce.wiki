@@ -1,6 +1,10 @@
 # Changelog
 All major changes to the project will be documented here the changelog begins at version 1.2.0
 
+## [1.2.0.1]
+### Changed
+- Upgrade jackson-datamapper dependency to 2.8.10.  This is to address CVE-2017-7525 and CVE-2017-15095.  While we are not directly affected by this issue we want to play nice for those who may pull in the jackson library through our dependency.
+
 ## [1.2.0]
 ### Added
 - Apache 2.0 licensed
